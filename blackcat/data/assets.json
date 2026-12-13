@@ -1,0 +1,992 @@
+{
+  "A01": {
+    "name": "아르칸 기준 인물",
+    "src": "assets/A01.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A02": {
+    "name": "콩이 기준 동물",
+    "src": "assets/A02.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A03": {
+    "name": "흑표범 본체",
+    "src": "assets/A03.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A04": {
+    "name": "사람 모습 기본 스탠딩",
+    "src": "assets/A04.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A05": {
+    "name": "스탠딩 - 능청",
+    "src": "assets/A05.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A06": {
+    "name": "스탠딩 - 당황",
+    "src": "assets/A06.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A07": {
+    "name": "스탠딩 - 애교",
+    "src": "assets/A07.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "A08": {
+    "name": "스탠딩 - 외출복",
+    "src": "assets/A08.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A09": {
+    "name": "콩이 스탠딩",
+    "src": "assets/A09.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "A10": {
+    "name": "흑표범 스탠딩",
+    "src": "assets/A10.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "B01": {
+    "name": "레온시 도시 심벌",
+    "src": "assets/B01.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B02": {
+    "name": "레온시 메인 히어로 배경",
+    "src": "assets/B02.webp",
+    "width": 1672,
+    "height": 941
+  },
+  "B03": {
+    "name": "수인공존청 심벌",
+    "src": "assets/B03.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B04": {
+    "name": "레온수인종합병원 심벌",
+    "src": "assets/B04.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B05": {
+    "name": "공용 메뉴 아이콘 세트",
+    "src": "assets/B05.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B06": {
+    "name": "지도 장소 핀 세트",
+    "src": "assets/B06.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B07": {
+    "name": "공통 알림 및 선택 표시",
+    "src": "assets/B07.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "B08": {
+    "name": "도시 안내서 표지 배경",
+    "src": "assets/B08.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "C01": {
+    "name": "커뮤니티 심벌",
+    "src": "assets/C01.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C02": {
+    "name": "커뮤니티 가로 배너",
+    "src": "assets/C02.webp",
+    "width": 1800,
+    "height": 600
+  },
+  "C03": {
+    "name": "기본 프로필",
+    "src": "assets/C03.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C04": {
+    "name": "고양이 회원",
+    "src": "assets/C04.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C05": {
+    "name": "강아지 회원",
+    "src": "assets/C05.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C06": {
+    "name": "토끼 회원",
+    "src": "assets/C06.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C07": {
+    "name": "다람쥐 회원",
+    "src": "assets/C07.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C08": {
+    "name": "수의사 회원",
+    "src": "assets/C08.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C09": {
+    "name": "익명 회원",
+    "src": "assets/C09.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C10": {
+    "name": "인기글 썸네일 기본",
+    "src": "assets/C10.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C11": {
+    "name": "커뮤니티 바로가기 말풍선",
+    "src": "assets/C11.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "C12": {
+    "name": "공지·점검 배너",
+    "src": "assets/C12.webp",
+    "width": 1800,
+    "height": 600
+  },
+  "D01": {
+    "name": "동반 등록증 – 흑묘",
+    "src": "assets/D01.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "D02": {
+    "name": "종족 정정 신청서",
+    "src": "assets/D02.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D03": {
+    "name": "혼인 동반 등록 신청서",
+    "src": "assets/D03.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D04": {
+    "name": "정기검진 안내 우편",
+    "src": "assets/D04.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D05": {
+    "name": "정기검진 결과표",
+    "src": "assets/D05.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D06": {
+    "name": "대형 맹수 교육 수료증",
+    "src": "assets/D06.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "D07": {
+    "name": "가족계획 안내문",
+    "src": "assets/D07.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D08": {
+    "name": "냥생동반자 명함",
+    "src": "assets/D08.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "D09": {
+    "name": "영업 종료 안내문",
+    "src": "assets/D09.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D10": {
+    "name": "공존청 조회 화면",
+    "src": "assets/D10.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D11": {
+    "name": "캣타워 설명서",
+    "src": "assets/D11.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "D12": {
+    "name": "마트 영수증",
+    "src": "assets/D12.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E01": {
+    "name": "고양이 도감 이미지",
+    "src": "assets/E01.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E02": {
+    "name": "강아지 도감 이미지",
+    "src": "assets/E02.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E03": {
+    "name": "토끼 도감 이미지",
+    "src": "assets/E03.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E04": {
+    "name": "다람쥐 도감 이미지",
+    "src": "assets/E04.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E05": {
+    "name": "흑표범 도감 이미지",
+    "src": "assets/E05.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E06": {
+    "name": "여우 도감 이미지",
+    "src": "assets/E06.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E07": {
+    "name": "늑대 도감 이미지",
+    "src": "assets/E07.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E08": {
+    "name": "사자 도감 이미지",
+    "src": "assets/E08.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "E09": {
+    "name": "곰 도감 이미지",
+    "src": "assets/E09.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "G01": {
+    "name": "레온시청 외관",
+    "src": "assets/G01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G02": {
+    "name": "레온시청 안내 로비",
+    "src": "assets/G02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G03": {
+    "name": "수인공존청 레온지청 외관",
+    "src": "assets/G03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G04": {
+    "name": "공존청 통합 민원 로비",
+    "src": "assets/G04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G05": {
+    "name": "동반 등록 상담실",
+    "src": "assets/G05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G06": {
+    "name": "종족 정정 창구",
+    "src": "assets/G06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G08": {
+    "name": "대형 맹수 동반자 교육실",
+    "src": "assets/G08.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G09": {
+    "name": "수인 생활지원관 외관",
+    "src": "assets/G09.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G10": {
+    "name": "생활지원관 상담실",
+    "src": "assets/G10.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G11": {
+    "name": "레온도서관 외관",
+    "src": "assets/G11.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "G12": {
+    "name": "도서관 자료 열람실",
+    "src": "assets/G12.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H01": {
+    "name": "레온수인종합병원 외관",
+    "src": "assets/H01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H02": {
+    "name": "병원 접수·대기실",
+    "src": "assets/H02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H03": {
+    "name": "일반 수인 진료실",
+    "src": "assets/H03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H04": {
+    "name": "대형 수인 검진실",
+    "src": "assets/H04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H05": {
+    "name": "가족계획 상담실",
+    "src": "assets/H05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "H06": {
+    "name": "생식의료 상담용 안내 배경",
+    "src": "assets/H06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L01": {
+    "name": "냥생동반자 외관 - 영업 중",
+    "src": "assets/L01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L02": {
+    "name": "냥생동반자 외관 - 영업 종료",
+    "src": "assets/L02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L03": {
+    "name": "냥생동반자 내부",
+    "src": "assets/L03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L04": {
+    "name": "냥생동반자 창가",
+    "src": "assets/L04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L05": {
+    "name": "사라진 라운지 내부",
+    "src": "assets/L05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L06": {
+    "name": "일반 수인 라운지 외관",
+    "src": "assets/L06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L07": {
+    "name": "일반 수인 라운지 휴게실",
+    "src": "assets/L07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "L08": {
+    "name": "일반 수인 라운지 상담실",
+    "src": "assets/L08.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M01": {
+    "name": "레온시 전체 지도 - 기준본",
+    "src": "assets/M01.webp",
+    "width": 1672,
+    "height": 941
+  },
+  "M02": {
+    "name": "레온시 지도 - 저녁",
+    "src": "assets/M02.webp",
+    "width": 1672,
+    "height": 941
+  },
+  "M03": {
+    "name": "레온시 지도 - 겨울밤",
+    "src": "assets/M03.webp",
+    "width": 1671,
+    "height": 941
+  },
+  "M04": {
+    "name": "주거 골목 전경",
+    "src": "assets/M04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M05": {
+    "name": "중앙 광장",
+    "src": "assets/M05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M06": {
+    "name": "행정 거리",
+    "src": "assets/M06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M07": {
+    "name": "상업 거리",
+    "src": "assets/M07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M08": {
+    "name": "옛 상가 골목",
+    "src": "assets/M08.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "M09": {
+    "name": "교통·생활 거리",
+    "src": "assets/M09.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N01": {
+    "name": "레온중앙공원 입구",
+    "src": "assets/N01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N02": {
+    "name": "공원 벤치와 잔디",
+    "src": "assets/N02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N03": {
+    "name": "레온천 산책로",
+    "src": "assets/N03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N04": {
+    "name": "숲길",
+    "src": "assets/N04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N05": {
+    "name": "숲 전망대",
+    "src": "assets/N05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N06": {
+    "name": "공원 겨울밤",
+    "src": "assets/N06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "N07": {
+    "name": "버스 정류장",
+    "src": "assets/N07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "O01": {
+    "name": "분홍 리본",
+    "src": "assets/O01.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O02": {
+    "name": "소형 이동장",
+    "src": "assets/O02.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O03": {
+    "name": "정상 캣타워",
+    "src": "assets/O03.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O04": {
+    "name": "부러진 캣타워",
+    "src": "assets/O04.webp",
+    "width": 1233,
+    "height": 1276
+  },
+  "O05": {
+    "name": "고양이 방석",
+    "src": "assets/O05.webp",
+    "width": 1266,
+    "height": 1242
+  },
+  "O06": {
+    "name": "고양이 밥그릇",
+    "src": "assets/O06.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O07": {
+    "name": "츄르 간식",
+    "src": "assets/O07.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O08": {
+    "name": "낚싯대 장난감",
+    "src": "assets/O08.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O09": {
+    "name": "소고기 팩",
+    "src": "assets/O09.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O10": {
+    "name": "쇼핑카트",
+    "src": "assets/O10.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O11": {
+    "name": "노트북",
+    "src": "assets/O11.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O12": {
+    "name": "스마트폰",
+    "src": "assets/O12.webp",
+    "width": 1242,
+    "height": 1266
+  },
+  "O13": {
+    "name": "사진첩",
+    "src": "assets/O13.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O14": {
+    "name": "아르칸의 지갑",
+    "src": "assets/O14.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O15": {
+    "name": "고기 배송 상자",
+    "src": "assets/O15.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O16": {
+    "name": "캐리어",
+    "src": "assets/O16.webp",
+    "width": 1230,
+    "height": 1278
+  },
+  "O17": {
+    "name": "대형 수인용 침대",
+    "src": "assets/O17.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "O18": {
+    "name": "꼬리 통과형 바지",
+    "src": "assets/O18.webp",
+    "width": 1243,
+    "height": 1265
+  },
+  "O19": {
+    "name": "귀 공간 비니",
+    "src": "assets/O19.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O20": {
+    "name": "체중계",
+    "src": "assets/O20.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O21": {
+    "name": "소형 수인 체중계",
+    "src": "assets/O21.webp",
+    "width": 1254,
+    "height": 1254
+  },
+  "O22": {
+    "name": "청소기",
+    "src": "assets/O22.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  "R01": {
+    "name": "주거 건물 외관",
+    "src": "assets/R01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R02": {
+    "name": "공동 현관 및 우편함",
+    "src": "assets/R02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R03": {
+    "name": "집 내부 평면도",
+    "src": "assets/R03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R04": {
+    "name": "거실 기준본",
+    "src": "assets/R04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R05": {
+    "name": "거실 - 캣타워 붕괴 후",
+    "src": "assets/R05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R06": {
+    "name": "거실 - 겨울밤",
+    "src": "assets/R06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R07": {
+    "name": "주방 기준본",
+    "src": "assets/R07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R08": {
+    "name": "주방 - 냉장고 앞",
+    "src": "assets/R08.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R09": {
+    "name": "침실 기준본",
+    "src": "assets/R09.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R10": {
+    "name": "침실 - 일주일째 새벽",
+    "src": "assets/R10.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R11": {
+    "name": "욕실 문 앞 복도",
+    "src": "assets/R11.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R12": {
+    "name": "욕실 내부",
+    "src": "assets/R12.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R13": {
+    "name": "집 현관",
+    "src": "assets/R13.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R14": {
+    "name": "창가·베란다",
+    "src": "assets/R14.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "R15": {
+    "name": "작은 방  작업실",
+    "src": "assets/R15.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S01": {
+    "name": "레온마트 외관",
+    "src": "assets/S01.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S02": {
+    "name": "레온마트 정육 코너",
+    "src": "assets/S02.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S03": {
+    "name": "레온마트 계산대",
+    "src": "assets/S03.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S04": {
+    "name": "동네 편의점 외관",
+    "src": "assets/S04.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S05": {
+    "name": "동네 편의점 내부",
+    "src": "assets/S05.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S06": {
+    "name": "꼬리상점 외관",
+    "src": "assets/S06.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S07": {
+    "name": "꼬리상점 내부",
+    "src": "assets/S07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S08": {
+    "name": "수인 맞춤 의류점 외관",
+    "src": "assets/S08.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S09": {
+    "name": "수인 맞춤 의류점 내부",
+    "src": "assets/S09.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S10": {
+    "name": "햇살 카페 외관",
+    "src": "assets/S10.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S11": {
+    "name": "햇살 카페 창가",
+    "src": "assets/S11.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S12": {
+    "name": "고기 전문 식당 외관",
+    "src": "assets/S12.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S13": {
+    "name": "고기 전문 식당 내부",
+    "src": "assets/S13.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S14": {
+    "name": "수인 친화 숙박시설 외관",
+    "src": "assets/S14.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S15": {
+    "name": "숙박시설 프런트",
+    "src": "assets/S15.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "V01": {
+    "name": "라운지 첫 만남",
+    "src": "assets/V01.webp",
+    "width": 1036,
+    "height": 1518
+  },
+  "V02": {
+    "name": "EP1 사료 불만",
+    "src": "assets/V02.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V03": {
+    "name": "EP1 냉장고 위",
+    "src": "assets/V03.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V04": {
+    "name": "EP2 새벽 정체 발각",
+    "src": "assets/V04.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V05": {
+    "name": "EP3 커뮤니티 반박",
+    "src": "assets/V05.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V06": {
+    "name": "EP4 이동장",
+    "src": "assets/V06.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V07": {
+    "name": "EP5 고백 직전",
+    "src": "assets/V07.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V08": {
+    "name": "캣타워 붕괴",
+    "src": "assets/V08.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V09": {
+    "name": "욕실 문 앞 대기",
+    "src": "assets/V09.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V10": {
+    "name": "현관 마중 - 흑표범",
+    "src": "assets/V10.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V11": {
+    "name": "마트 장보기",
+    "src": "assets/V11.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V12": {
+    "name": "커뮤니티 사진 01 - 손바닥만 한 콩이",
+    "src": "assets/V12.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V13": {
+    "name": "커뮤니티 사진 02 - 리본과 바구니",
+    "src": "assets/V13.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V14": {
+    "name": "커뮤니티 사진 03 - 소파",
+    "src": "assets/V14.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V15": {
+    "name": "커뮤니티 사진 04 - 냉장고",
+    "src": "assets/V15.webp",
+    "width": 1086,
+    "height": 1448
+  },
+  "V16": {
+    "name": "커뮤니티 사진 05 - 무릎베개",
+    "src": "assets/V16.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V17": {
+    "name": "커뮤니티 사진 06 - 햇빛 속 무늬",
+    "src": "assets/V17.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V18": {
+    "name": "국가 공인 고양이",
+    "src": "assets/V18.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "V19": {
+    "name": "혼인 신청서",
+    "src": "assets/V19.webp",
+    "width": 1122,
+    "height": 1402
+  },
+  "G07": {
+    "name": "혼인 동반 등록 상담실",
+    "src": "assets/G07.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "S16": {
+    "name": "숙박시설 객실",
+    "src": "assets/S16.webp",
+    "width": 1448,
+    "height": 1086
+  }
+}
