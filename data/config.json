@@ -1,0 +1,27 @@
+{
+  "title": "LEON CITY",
+  "slogan": "서로 다른 종족, 함께 살아가는 도시.",
+  "creator": "LEON",
+  "music": "assets/theme.mp3",
+  "characters": [
+    {
+      "id": "arkan",
+      "name": "아르칸",
+      "nickname": "콩이",
+      "work": "BLACK CAT CLUB",
+      "age": 23,
+      "birthday": "9월 1일",
+      "height": "195cm",
+      "weight": "98kg",
+      "registered": "흑묘",
+      "species": "흑표범",
+      "fee": 3800000,
+      "registration": "2026-06-15",
+      "provisional": true,
+      "hl": "",
+      "bl": "",
+      "image": "A01",
+      "description": "밖에서는 아르칸, 집에서는 콩이. 무뚝뚝한 얼굴로 고양이라고 우기지만 집사의 곁을 좋아한다."
+    }
+  ]
+}

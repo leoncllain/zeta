@@ -1,0 +1,1405 @@
+{
+  "R01": {
+    "name": "우리 집 · 빌라",
+    "exits": [
+      "R02",
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "공동 현관",
+        "route": "place/R02",
+        "x": 48,
+        "y": 65
+      }
+    ],
+    "description": "아르칸과 함께 지내는 집.",
+    "sprite": null,
+    "event": null
+  },
+  "R02": {
+    "name": "공동 현관",
+    "exits": [
+      "R01",
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "우편함",
+        "route": "item/D04",
+        "x": 79,
+        "y": 45
+      },
+      {
+        "label": "고기 배송",
+        "route": "item/O15",
+        "x": 70,
+        "y": 79
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "R03": {
+    "name": "우리 집",
+    "exits": [
+      "R04",
+      "R07",
+      "R09",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15"
+    ],
+    "hotspots": [
+      {
+        "label": "침실",
+        "route": "place/R09",
+        "x": 23,
+        "y": 40
+      },
+      {
+        "label": "거실",
+        "route": "place/R04",
+        "x": 49,
+        "y": 42
+      },
+      {
+        "label": "작업실",
+        "route": "place/R15",
+        "x": 77,
+        "y": 38
+      },
+      {
+        "label": "주방",
+        "route": "place/R07",
+        "x": 35,
+        "y": 74
+      },
+      {
+        "label": "욕실",
+        "route": "place/R12",
+        "x": 79,
+        "y": 79
+      },
+      {
+        "label": "현관",
+        "route": "place/R13",
+        "x": 62,
+        "y": 85
+      },
+      {
+        "label": "베란다",
+        "route": "place/R14",
+        "x": 50,
+        "y": 15
+      }
+    ],
+    "description": "방을 선택해 이동해 보세요.",
+    "sprite": null,
+    "event": null
+  },
+  "R04": {
+    "name": "거실",
+    "exits": [
+      "R03",
+      "R05",
+      "R06",
+      "R07",
+      "R15"
+    ],
+    "hotspots": [
+      {
+        "label": "털뭉치연합",
+        "route": "community",
+        "x": 53,
+        "y": 65
+      },
+      {
+        "label": "캣타워",
+        "route": "item/O03",
+        "x": 83,
+        "y": 40
+      },
+      {
+        "label": "방석",
+        "route": "item/O05",
+        "x": 72,
+        "y": 69
+      },
+      {
+        "label": "사진첩",
+        "route": "gallery",
+        "x": 29,
+        "y": 59
+      },
+      {
+        "label": "장난감",
+        "route": "item/O08",
+        "x": 60,
+        "y": 82
+      }
+    ],
+    "description": "아르칸이 편하게 쉬는 공간.",
+    "sprite": "A04",
+    "event": "V08"
+  },
+  "R05": {
+    "name": "거실 · 캣타워 붕괴",
+    "exits": [
+      "R04"
+    ],
+    "hotspots": [
+      {
+        "label": "부서진 캣타워",
+        "route": "item/O04",
+        "x": 76,
+        "y": 65
+      },
+      {
+        "label": "후기",
+        "route": "post/tower",
+        "x": 58,
+        "y": 78
+      }
+    ],
+    "description": "",
+    "sprite": "A06",
+    "event": "V08"
+  },
+  "R06": {
+    "name": "거실 · 겨울밤",
+    "exits": [
+      "R04"
+    ],
+    "hotspots": [
+      {
+        "label": "겨울밤의 대화",
+        "route": "event/V07",
+        "x": 45,
+        "y": 58
+      }
+    ],
+    "description": "",
+    "sprite": "A04",
+    "event": "V07"
+  },
+  "R07": {
+    "name": "주방",
+    "exits": [
+      "R08",
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "냉장고",
+        "route": "place/R08",
+        "x": 85,
+        "y": 50
+      },
+      {
+        "label": "밥그릇",
+        "route": "item/O06",
+        "x": 46,
+        "y": 78
+      },
+      {
+        "label": "사료 사건",
+        "route": "event/V02",
+        "x": 26,
+        "y": 57
+      }
+    ],
+    "description": "",
+    "sprite": "A05",
+    "event": "V02"
+  },
+  "R08": {
+    "name": "냉장고 앞",
+    "exits": [
+      "R07"
+    ],
+    "hotspots": [
+      {
+        "label": "소고기 재고",
+        "route": "item/O09",
+        "x": 75,
+        "y": 55
+      },
+      {
+        "label": "냉장고 위",
+        "route": "event/V03",
+        "x": 77,
+        "y": 18
+      },
+      {
+        "label": "일상 사진",
+        "route": "event/V15",
+        "x": 25,
+        "y": 70
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "R09": {
+    "name": "침실",
+    "exits": [
+      "R10",
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "협탁 메모",
+        "route": "note/bed",
+        "x": 22,
+        "y": 54
+      },
+      {
+        "label": "새벽의 기억",
+        "route": "event/V04",
+        "x": 48,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": "V04"
+  },
+  "R10": {
+    "name": "침실 · 새벽",
+    "exits": [
+      "R09"
+    ],
+    "hotspots": [
+      {
+        "label": "새벽의 기억",
+        "route": "event/V04",
+        "x": 50,
+        "y": 62
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": "V04"
+  },
+  "R11": {
+    "name": "욕실 앞 복도",
+    "exits": [
+      "R12",
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "문 앞 대기",
+        "route": "event/V09",
+        "x": 62,
+        "y": 67
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": "V09"
+  },
+  "R12": {
+    "name": "욕실",
+    "exits": [
+      "R11"
+    ],
+    "hotspots": [
+      {
+        "label": "청소기 소동",
+        "route": "item/O22",
+        "x": 25,
+        "y": 75
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "R13": {
+    "name": "현관",
+    "exits": [
+      "R03",
+      "R02"
+    ],
+    "hotspots": [
+      {
+        "label": "이동장",
+        "route": "item/O02",
+        "x": 80,
+        "y": 78
+      },
+      {
+        "label": "현관 마중",
+        "route": "event/V10",
+        "x": 46,
+        "y": 62
+      },
+      {
+        "label": "지갑",
+        "route": "item/O14",
+        "x": 18,
+        "y": 57
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "R14": {
+    "name": "베란다",
+    "exits": [
+      "R03"
+    ],
+    "hotspots": [
+      {
+        "label": "일광욕",
+        "route": "event/V17",
+        "x": 60,
+        "y": 65
+      },
+      {
+        "label": "분홍 리본",
+        "route": "item/O01",
+        "x": 78,
+        "y": 74
+      }
+    ],
+    "description": "",
+    "sprite": "A09",
+    "event": "V17"
+  },
+  "R15": {
+    "name": "작업실",
+    "exits": [
+      "R03",
+      "R04"
+    ],
+    "hotspots": [
+      {
+        "label": "노트북 · 털뭉치연합",
+        "route": "community",
+        "x": 80,
+        "y": 56
+      },
+      {
+        "label": "검색 기록",
+        "route": "searchlog",
+        "x": 74,
+        "y": 72
+      },
+      {
+        "label": "스마트폰",
+        "route": "phone",
+        "x": 28,
+        "y": 70
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G01": {
+    "name": "",
+    "exits": [
+      "G02"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/G02",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G03": {
+    "name": "",
+    "exits": [
+      "G04"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/G04",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G09": {
+    "name": "",
+    "exits": [
+      "G10"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/G10",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G11": {
+    "name": "",
+    "exits": [
+      "G12"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/G12",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "H01": {
+    "name": "",
+    "exits": [
+      "H02"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/H02",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "L06": {
+    "name": "",
+    "exits": [
+      "L07"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/L07",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S01": {
+    "name": "",
+    "exits": [
+      "S02"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S02",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S04": {
+    "name": "",
+    "exits": [
+      "S05"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S05",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S06": {
+    "name": "",
+    "exits": [
+      "S07"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S07",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S08": {
+    "name": "",
+    "exits": [
+      "S09"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S09",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S10": {
+    "name": "",
+    "exits": [
+      "S11"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S11",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S12": {
+    "name": "",
+    "exits": [
+      "S13"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S13",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S14": {
+    "name": "",
+    "exits": [
+      "S15"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/S15",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "N01": {
+    "name": "",
+    "exits": [
+      "N02"
+    ],
+    "hotspots": [
+      {
+        "label": "입장",
+        "route": "place/N02",
+        "x": 50,
+        "y": 61
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G02": {
+    "name": "시청 안내 로비",
+    "exits": [
+      "G01"
+    ],
+    "hotspots": [
+      {
+        "label": "신규 주민 안내서",
+        "route": "guide",
+        "x": 51,
+        "y": 42
+      },
+      {
+        "label": "주민 도감",
+        "route": "residents",
+        "x": 76,
+        "y": 63
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G04": {
+    "name": "통합 민원 로비",
+    "exits": [
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G03"
+    ],
+    "hotspots": [
+      {
+        "label": "동반 등록",
+        "route": "place/G05",
+        "x": 34,
+        "y": 42
+      },
+      {
+        "label": "종족 정정",
+        "route": "place/G06",
+        "x": 67,
+        "y": 42
+      },
+      {
+        "label": "번호표",
+        "route": "note/ticket",
+        "x": 22,
+        "y": 73
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G05": {
+    "name": "동반 등록 상담실",
+    "exits": [
+      "G04"
+    ],
+    "hotspots": [
+      {
+        "label": "동반 등록증",
+        "route": "document/D01",
+        "x": 52,
+        "y": 58
+      },
+      {
+        "label": "국가 공인 고양이",
+        "route": "event/V18",
+        "x": 77,
+        "y": 70
+      }
+    ],
+    "description": "",
+    "sprite": "A05",
+    "event": "V18"
+  },
+  "G06": {
+    "name": "종족 정정 창구",
+    "exits": [
+      "G04"
+    ],
+    "hotspots": [
+      {
+        "label": "정정 신청서",
+        "route": "document/D02",
+        "x": 48,
+        "y": 65
+      },
+      {
+        "label": "라운지 조회",
+        "route": "document/D10",
+        "x": 74,
+        "y": 46
+      }
+    ],
+    "description": "",
+    "sprite": "A06",
+    "event": null
+  },
+  "G07": {
+    "name": "혼인 동반 등록 상담실",
+    "exits": [
+      "G04"
+    ],
+    "hotspots": [
+      {
+        "label": "혼인 신청서",
+        "route": "document/D03",
+        "x": 56,
+        "y": 55
+      },
+      {
+        "label": "아르칸의 신청서",
+        "route": "event/V19",
+        "x": 76,
+        "y": 68
+      }
+    ],
+    "description": "혼인 동반 등록은 양측의 자발적 의사에 따라 이루어진다.",
+    "sprite": "A07",
+    "event": "V19"
+  },
+  "G08": {
+    "name": "대형 맹수 동반자 교육실",
+    "exits": [
+      "G04"
+    ],
+    "hotspots": [
+      {
+        "label": "생활 안전 교육",
+        "route": "note/training",
+        "x": 50,
+        "y": 25
+      },
+      {
+        "label": "교육 수료증",
+        "route": "document/D06",
+        "x": 38,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G10": {
+    "name": "생활지원관 상담실",
+    "exits": [
+      "G09"
+    ],
+    "hotspots": [
+      {
+        "label": "고기 배송",
+        "route": "item/O15",
+        "x": 25,
+        "y": 65
+      },
+      {
+        "label": "맞춤 침대",
+        "route": "item/O17",
+        "x": 66,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "G12": {
+    "name": "도서관 자료 열람실",
+    "exits": [
+      "G11"
+    ],
+    "hotspots": [
+      {
+        "label": "수인 도감",
+        "route": "encyclopedia",
+        "x": 49,
+        "y": 46
+      },
+      {
+        "label": "도시 안내서",
+        "route": "guide",
+        "x": 75,
+        "y": 62
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "H02": {
+    "name": "병원 접수·대기실",
+    "exits": [
+      "H03",
+      "H04",
+      "H05",
+      "H01"
+    ],
+    "hotspots": [
+      {
+        "label": "검진 안내",
+        "route": "document/D04",
+        "x": 37,
+        "y": 48
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "H03": {
+    "name": "일반 수인 진료실",
+    "exits": [
+      "H02"
+    ],
+    "hotspots": [
+      {
+        "label": "검진 결과표",
+        "route": "document/D05",
+        "x": 55,
+        "y": 60
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "H04": {
+    "name": "대형 수인 검진실",
+    "exits": [
+      "H02"
+    ],
+    "hotspots": [
+      {
+        "label": "체중계",
+        "route": "item/O20",
+        "x": 56,
+        "y": 77
+      },
+      {
+        "label": "소형 체중계",
+        "route": "item/O21",
+        "x": 32,
+        "y": 75
+      }
+    ],
+    "description": "",
+    "sprite": "A06",
+    "event": null
+  },
+  "H05": {
+    "name": "가족계획 상담실",
+    "exits": [
+      "H02",
+      "H06"
+    ],
+    "hotspots": [
+      {
+        "label": "가족계획 안내",
+        "route": "document/D07",
+        "x": 55,
+        "y": 59
+      }
+    ],
+    "description": "희망할 때만 안내를 열람할 수 있어요.",
+    "sprite": null,
+    "event": null
+  },
+  "H06": {
+    "name": "생식의료 안내",
+    "exits": [
+      "H05"
+    ],
+    "hotspots": [
+      {
+        "label": "안내문",
+        "route": "document/D07",
+        "x": 53,
+        "y": 50
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "L01": {
+    "name": "냥생동반자",
+    "exits": [
+      "L03",
+      "L02"
+    ],
+    "hotspots": [
+      {
+        "label": "라운지 입장",
+        "route": "place/L03",
+        "x": 51,
+        "y": 62
+      },
+      {
+        "label": "첫 만남",
+        "route": "event/V01",
+        "x": 75,
+        "y": 70
+      }
+    ],
+    "description": "첫 만남의 기억을 방문합니다.",
+    "sprite": null,
+    "event": null
+  },
+  "L03": {
+    "name": "냥생동반자 내부",
+    "exits": [
+      "L04",
+      "L01"
+    ],
+    "hotspots": [
+      {
+        "label": "명함",
+        "route": "document/D08",
+        "x": 57,
+        "y": 62
+      },
+      {
+        "label": "창가",
+        "route": "place/L04",
+        "x": 76,
+        "y": 42
+      },
+      {
+        "label": "첫 만남",
+        "route": "event/V01",
+        "x": 39,
+        "y": 68
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": "V01"
+  },
+  "L04": {
+    "name": "라운지 창가",
+    "exits": [
+      "L03"
+    ],
+    "hotspots": [
+      {
+        "label": "첫 만남",
+        "route": "event/V01",
+        "x": 48,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": "A09",
+    "event": "V01"
+  },
+  "L02": {
+    "name": "영업 종료된 라운지",
+    "exits": [
+      "L05",
+      "L01"
+    ],
+    "hotspots": [
+      {
+        "label": "안내문",
+        "route": "document/D09",
+        "x": 50,
+        "y": 45
+      },
+      {
+        "label": "반품하러 왔습니다",
+        "route": "event/V06",
+        "x": 68,
+        "y": 72
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": "V06"
+  },
+  "L05": {
+    "name": "비어 있는 라운지",
+    "exits": [
+      "L02"
+    ],
+    "hotspots": [
+      {
+        "label": "전화 연결 기록",
+        "route": "note/call",
+        "x": 50,
+        "y": 58
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "L07": {
+    "name": "일반 수인 라운지 휴게실",
+    "exits": [
+      "L08",
+      "L06"
+    ],
+    "hotspots": [
+      {
+        "label": "매칭 규칙",
+        "route": "guide",
+        "x": 56,
+        "y": 55
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "L08": {
+    "name": "일반 라운지 상담실",
+    "exits": [
+      "L07"
+    ],
+    "hotspots": [
+      {
+        "label": "동반자 제도",
+        "route": "guide",
+        "x": 52,
+        "y": 55
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "M05": {
+    "name": "중앙 광장",
+    "exits": [],
+    "hotspots": [
+      {
+        "label": "도시 소식",
+        "route": "note/news",
+        "x": 73,
+        "y": 48
+      },
+      {
+        "label": "털뭉치연합",
+        "route": "community",
+        "x": 27,
+        "y": 55
+      },
+      {
+        "label": "레온시 안내",
+        "route": "guide",
+        "x": 50,
+        "y": 70
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "N02": {
+    "name": "공원 벤치와 잔디",
+    "exits": [
+      "N01",
+      "N03",
+      "N06"
+    ],
+    "hotspots": [
+      {
+        "label": "벤치",
+        "route": "note/park",
+        "x": 52,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "N03": {
+    "name": "레온천 산책로",
+    "exits": [
+      "N02",
+      "N04"
+    ],
+    "hotspots": [
+      {
+        "label": "산책 메모",
+        "route": "note/park",
+        "x": 53,
+        "y": 55
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "N04": {
+    "name": "숲길",
+    "exits": [
+      "N05",
+      "N03"
+    ],
+    "hotspots": [
+      {
+        "label": "전망대",
+        "route": "place/N05",
+        "x": 50,
+        "y": 48
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "N05": {
+    "name": "숲 전망대",
+    "exits": [
+      "N04"
+    ],
+    "hotspots": [
+      {
+        "label": "본래 모습 보기",
+        "route": "note/forest",
+        "x": 52,
+        "y": 60
+      }
+    ],
+    "description": "",
+    "sprite": "A10",
+    "event": null
+  },
+  "N06": {
+    "name": "공원 겨울밤",
+    "exits": [
+      "N02"
+    ],
+    "hotspots": [
+      {
+        "label": "겨울 산책",
+        "route": "note/park",
+        "x": 48,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "N07": {
+    "name": "버스 정류장",
+    "exits": [
+      "S14"
+    ],
+    "hotspots": [
+      {
+        "label": "숙박시설로 이동",
+        "route": "place/S14",
+        "x": 46,
+        "y": 52
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S02": {
+    "name": "레온마트 정육 코너",
+    "exits": [
+      "S03",
+      "S01"
+    ],
+    "hotspots": [
+      {
+        "label": "소고기 팩",
+        "route": "item/O09",
+        "x": 63,
+        "y": 50
+      },
+      {
+        "label": "마트 장보기",
+        "route": "event/V11",
+        "x": 40,
+        "y": 73
+      },
+      {
+        "label": "쇼핑카트",
+        "route": "item/O10",
+        "x": 20,
+        "y": 72
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": "V11"
+  },
+  "S03": {
+    "name": "레온마트 계산대",
+    "exits": [
+      "S02"
+    ],
+    "hotspots": [
+      {
+        "label": "영수증",
+        "route": "document/D12",
+        "x": 55,
+        "y": 58
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S05": {
+    "name": "동네 편의점 내부",
+    "exits": [
+      "S04"
+    ],
+    "hotspots": [
+      {
+        "label": "츄르",
+        "route": "item/O07",
+        "x": 62,
+        "y": 55
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "S07": {
+    "name": "꼬리상점 내부",
+    "exits": [
+      "S06"
+    ],
+    "hotspots": [
+      {
+        "label": "캣타워",
+        "route": "item/O03",
+        "x": 25,
+        "y": 52
+      },
+      {
+        "label": "권장 체중",
+        "route": "document/D11",
+        "x": 45,
+        "y": 58
+      },
+      {
+        "label": "대형 침대",
+        "route": "item/O17",
+        "x": 77,
+        "y": 55
+      },
+      {
+        "label": "리본",
+        "route": "item/O01",
+        "x": 60,
+        "y": 75
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S09": {
+    "name": "수인 맞춤 의류점 내부",
+    "exits": [
+      "S08"
+    ],
+    "hotspots": [
+      {
+        "label": "꼬리 통과형 바지",
+        "route": "item/O18",
+        "x": 30,
+        "y": 54
+      },
+      {
+        "label": "귀 공간 비니",
+        "route": "item/O19",
+        "x": 69,
+        "y": 53
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S11": {
+    "name": "햇살 카페 창가",
+    "exits": [
+      "S10"
+    ],
+    "hotspots": [
+      {
+        "label": "창가 자리",
+        "route": "note/cafe",
+        "x": 53,
+        "y": 63
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "S13": {
+    "name": "고기 전문 식당 내부",
+    "exits": [
+      "S12"
+    ],
+    "hotspots": [
+      {
+        "label": "고기 주문",
+        "route": "note/grill",
+        "x": 49,
+        "y": 65
+      }
+    ],
+    "description": "",
+    "sprite": "A08",
+    "event": null
+  },
+  "S15": {
+    "name": "숙박시설 프런트",
+    "exits": [
+      "S14",
+      "S16"
+    ],
+    "hotspots": [
+      {
+        "label": "객실",
+        "route": "place/S16",
+        "x": 55,
+        "y": 49
+      }
+    ],
+    "description": "",
+    "sprite": null,
+    "event": null
+  },
+  "S16": {
+    "name": "숙박시설 객실",
+    "exits": [
+      "S15"
+    ],
+    "hotspots": [
+      {
+        "label": "캐리어",
+        "route": "item/O16",
+        "x": 89,
+        "y": 75
+      }
+    ],
+    "description": "",
+    "sprite": "A09",
+    "event": null
+  }
+}
