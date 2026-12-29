@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#190708">
+<title>한유성의 암실</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#d8cec0;--red:#ad353b}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% -5%,#632023 0%,#280a0d 30%,#11090a 66%,#080709 100%);color:#e5d3cb;font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(98deg,transparent 0 3px,#a85d5910 4px,transparent 5px 9px);opacity:.22}
+header{text-align:center;padding:54px 20px 47px;position:relative}
+.safelight{position:absolute;width:122px;height:19px;top:0;left:50%;transform:translateX(-50%);background:#211314;border-radius:0 0 50% 50%;border-bottom:5px solid #e94c49;box-shadow:0 5px 24px 7px #d2272d77,0 30px 95px 25px #a5262833}
+h1{font-family:Georgia,"Batang",serif;font-weight:400;font-size:clamp(28px,5vw,46px);letter-spacing:.12em;margin:12px 0;color:#ebd9d0;text-shadow:0 3px 18px #000}
+header p{font-size:13px;color:#d0a29e;margin:12px 0 0;letter-spacing:.035em}
+main{width:min(1420px,100%);margin:auto;padding:0 32px 38px}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:44px 22px;position:relative}
+.photo{position:relative;flex:0 1 calc((100% - 88px)/5);min-width:0;max-width:320px;margin:0;transform:rotate(var(--tilt));filter:drop-shadow(1px 10px 12px #000b)}
+.photo:before{content:"";position:absolute;height:3px;background:linear-gradient(#68504a,#2c1a19);top:-13px;left:-16px;right:-16px;z-index:-1;box-shadow:0 2px 2px #0009}
+.photo:after{content:"";position:absolute;top:-26px;left:48%;width:16px;height:47px;background:repeating-linear-gradient(90deg,#795646 0px,#aa8065 2px,#997053 4px,#79543e 7px);box-shadow:2px 4px 7px #170504aa;border-radius:2px;z-index:5;transform:rotate(-5deg);pointer-events:none}
+.print{background:linear-gradient(130deg,#ebe2d3,#c9b9a7);padding:8px 8px 18px;border-radius:1px;box-shadow:inset 0 0 1px #fff9}
+.frame{position:relative;aspect-ratio:4/5;isolation:isolate;overflow:hidden;background:#2a1718}
+.frame img,.frame canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+.frame img{object-fit:fill;filter:brightness(.92) saturate(.88)}
+.frame canvas{pointer-events:none;z-index:2}
+.hit{position:absolute;border:0;background:transparent;padding:0;z-index:3;cursor:crosshair;touch-action:manipulation;border-radius:50%}
+.hit:focus-visible{outline:2px dashed #fff;outline-offset:3px}
+.hit:disabled{cursor:default}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:4px;color:#cec0b8;padding:12px 0 0;font-size:12px;letter-spacing:.035em}
+figcaption span:last-child{font-family:Georgia,serif;color:#a3837b;font-size:11px;font-variant-numeric:tabular-nums}
+footer{text-align:center;margin:38px 0 0}
+#reset{border:1px solid #785054;color:#dcbfba;background:#1c1012;padding:10px 18px;font:inherit;font-size:12px;border-radius:3px;cursor:pointer}
+#reset:hover{background:#42171b}
+#status{display:block;margin:12px auto 0;min-height:1em;color:#b98c88;font-size:12px}
+@media(max-width:1050px){.photo{flex-basis:calc((100% - 44px)/3)}}
+@media(max-width:620px){header{padding:40px 12px 42px}main{padding:0 15px 28px}.gallery{gap:39px 14px}.photo{flex-basis:calc((100% - 14px)/2)}.print{padding:5px 5px 12px}figcaption{font-size:11px}.photo:before{left:-7px;right:-7px}.photo:after{width:12px;height:37px;top:-23px}footer{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="safelight" aria-hidden="true"></div><h1>한유성의 암실</h1><p>사진 속 오른쪽 얼굴을 눌러 보세요.</p></header>
+<main>
+<div class="gallery" id="gallery" aria-label="자매의 사진 다섯 장"></div>
+<footer><button id="reset" type="button">사진 처음부터 보기</button><span id="status" role="status" aria-live="polite"></span></footer>
+</main>
+<script src="photo-1.js"></script>
+<script src="photo-2.js"></script>
+<script src="photo-3.js"></script>
+<script src="photo-4.js"></script>
+<script src="photo-5.js"></script>
+<script>
+const photos=[
+ {title:'어린 시절, 마당',x:.734,y:.411,rx:.125,ry:.101,tilt:-2.1},
+ {title:'초등학교 겨울',x:.694,y:.504,rx:.146,ry:.116,tilt:1.6},
+ {title:'언니의 졸업식',x:.746,y:.373,rx:.133,ry:.115,tilt:-1.1},
+ {title:'아란의 대학 입학식',x:.721,y:.325,rx:.145,ry:.119,tilt:1.8},
+ {title:'얼마 전 카페',x:.737,y:.410,rx:.158,ry:.138,tilt:-1.5}
+];
+const W=1000,H=1250, gallery=document.querySelector('#gallery'), status=document.querySelector('#status');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let version=0,completed=0;
+function random(seed){return ()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}}
+function pathsFor(p,i){
+ const rand=random(129+i*98765), cx=p.x*W,cy=p.y*H,rx=p.rx*W,ry=p.ry*H;
+ const paths=[];
+ // Dense, irregular marker passes, each running across the face.
+ for(let j=0;j<15;j++){
+  const v=-.93+j*1.86/14, width=rx*Math.sqrt(1-v*v)*.98;
+  const direction=j%2===0?1:-1, pts=[], left=width*(.89+rand()*.30),right=width*(.89+rand()*.30);
+  for(let k=0;k<=9;k++){
+   const u=k/9*2-1;
+   pts.push([cx+direction*u*(u<0?left:right)+(rand()-.5)*19,cy+v*ry+(rand()-.5)*22+direction*u*12]);
+  }
+  paths.push({pts,width:Math.max(18,ry*.215)*(0.8+rand()*.4),ink:j%3===0?'#1c1718':'#100c0d'});
+ }
+ // Add diagonal streaks; their spacing and widths look hand-drawn rather than a solid patch.
+ for(let j=0;j<7;j++){
+  const angle=j<4?.60:-.72, offset=j<4?[-.68,-.27,.22,.68][j]:[-.47,.05,.48][j-4], span=Math.sqrt(1-offset*offset), pts=[];
+  for(let k=0;k<=8;k++){
+   const t=(k/8*2-1)*span*1.12;
+   const x=t*Math.cos(angle)-offset*Math.sin(angle), y=t*Math.sin(angle)+offset*Math.cos(angle);
+   pts.push([cx+x*rx+(rand()-.5)*13,cy+y*ry+(rand()-.5)*18]);
+  }
+  paths.push({pts,width:12+rand()*16,ink:j%2?'#0b0809':'#201b1c'});
+ }
+ return paths;
+}
+function drawSegment(ctx,a,b,width,ink){
+ ctx.strokeStyle=ink;ctx.lineWidth=width;ctx.lineCap='round';ctx.lineJoin='round';
+ ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke();
+}
+function animate(canvas,button,p,i){
+ if(button.disabled)return;button.disabled=true;
+ const ctx=canvas.getContext('2d'),paths=pathsFor(p,i),token=version;
+ const strokes=paths.flatMap(path=>path.pts.slice(1).map((b,k)=>({a:path.pts[k],b,width:path.width,ink:path.ink})));
+ let cursor=0,start=null;
+ function tick(now){
+  if(token!==version)return;
+  if(start===null)start=now;
+  const target=reduce?strokes.length:Math.min(strokes.length,Math.ceil((now-start)/1250*strokes.length)+1);
+  while(cursor<target){const s=strokes[cursor++];drawSegment(ctx,s.a,s.b,s.width,s.ink)}
+  if(cursor<strokes.length){requestAnimationFrame(tick);return}
+  completed++; status.textContent=completed===5?'다섯 장의 사진에 모두 표시했습니다.':completed+' / 5';
+ }
+ requestAnimationFrame(tick);
+}
+photos.forEach((p,i)=>{
+ const fig=document.createElement('figure');fig.className='photo';fig.style.setProperty('--tilt',p.tilt+'deg');
+ const print=document.createElement('div');print.className='print';
+ const frame=document.createElement('div');frame.className='frame';
+ const img=document.createElement('img');img.alt=p.title+' — 왼쪽 언니, 오른쪽 아란';img.src=window.PHOTOS?.[i]||String(i+1)+'.webp';img.draggable=false;
+ const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;canvas.setAttribute('aria-hidden','true');
+ const button=document.createElement('button');button.type='button';button.className='hit';button.setAttribute('aria-label',p.title+'의 아란 얼굴에 낙서하기');
+ Object.assign(button.style,{left:(p.x-p.rx)*100+'%',top:(p.y-p.ry)*100+'%',width:p.rx*200+'%',height:p.ry*200+'%'});
+ button.addEventListener('click',()=>animate(canvas,button,p,i));frame.append(img,canvas,button);print.append(frame);
+ const cap=document.createElement('figcaption');const name=document.createElement('span');name.textContent=p.title;const number=document.createElement('span');number.textContent=String(i+1).padStart(2,'0')+' / 05';cap.append(name,number);
+ fig.append(print,cap);gallery.append(fig);
+});
+document.querySelector('#reset').addEventListener('click',()=>{
+ version++;completed=0;status.textContent='';
+ for(const canvas of document.querySelectorAll('canvas'))canvas.getContext('2d').clearRect(0,0,W,H);
+ for(const button of document.querySelectorAll('.hit'))button.disabled=false;
+});
+</script>
+</body></html>
